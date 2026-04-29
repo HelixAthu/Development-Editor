@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Vanilla JS Pen</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="editor-container">
+        <div class="input-area">
+            <div class="panel">
+                <label>HTML</label>
+                <textarea id="html-code" placeholder="<div>Hello World</div>"></textarea>
+            </div>
+            <div class="panel">
+                <label>CSS</label>
+                <textarea id="css-code" placeholder="body { background: #f4f4f4; }"></textarea>
+            </div>
+            <div class="panel">
+                <label>JavaScript</label>
+                <textarea id="js-code" placeholder="console.log('Running...');"></textarea>
+            </div>
+        </div>
+        
+        <div class="output-area">
+            <label>Output</label>
+            <iframe id="output-frame"></iframe>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
